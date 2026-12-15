@@ -1,0 +1,369 @@
+{
+  "cleaning_report": {
+    "Dataset Used": "Groceries Dataset (groceries_dataset.csv)",
+    "Raw Rows": 38765,
+    "Raw Columns": 3,
+    "Null Rows Removed": 0,
+    "Blank Item Rows Removed": 0,
+    "Duplicate Basket-Item Rows Removed": 759,
+    "Cleaned Rows": 38006,
+    "Unique Customers": 3898,
+    "Unique Transactions (Baskets)": 14963,
+    "Unique Products": 167,
+    "Date Range": "2014-01-01 to 2015-12-30"
+  },
+  "eda_kpis": {
+    "total_transactions": 14963,
+    "total_unique_products": 167,
+    "total_customers": 3898,
+    "total_item_purchases": 38006,
+    "avg_basket_size": 2.54,
+    "median_basket_size": 2.0,
+    "min_basket_size": 1,
+    "max_basket_size": 10,
+    "multi_item_baskets": 14758,
+    "single_item_baskets": 205,
+    "multi_item_pct": 98.63,
+    "top_product": "whole milk",
+    "top_product_count": 2363
+  },
+  "apriori_params": {
+    "min_support": 0.001,
+    "min_confidence": 0.1,
+    "total_frequent_itemsets": 750,
+    "multi_item_frequent_itemsets": 601,
+    "total_rules_all_lift": 130,
+    "total_positive_lift_rules": 37
+  },
+  "top_10_products": [
+    {
+      "Product": "whole milk",
+      "Purchase_Count": 2363,
+      "Transaction_Pct": 15.79,
+      "Share_of_Items_Pct": 6.22,
+      "Cumulative_Share_Pct": 6.22
+    },
+    {
+      "Product": "other vegetables",
+      "Purchase_Count": 1827,
+      "Transaction_Pct": 12.21,
+      "Share_of_Items_Pct": 4.81,
+      "Cumulative_Share_Pct": 11.03
+    },
+    {
+      "Product": "rolls/buns",
+      "Purchase_Count": 1646,
+      "Transaction_Pct": 11.0,
+      "Share_of_Items_Pct": 4.33,
+      "Cumulative_Share_Pct": 15.36
+    },
+    {
+      "Product": "soda",
+      "Purchase_Count": 1453,
+      "Transaction_Pct": 9.71,
+      "Share_of_Items_Pct": 3.82,
+      "Cumulative_Share_Pct": 19.18
+    },
+    {
+      "Product": "yogurt",
+      "Purchase_Count": 1285,
+      "Transaction_Pct": 8.59,
+      "Share_of_Items_Pct": 3.38,
+      "Cumulative_Share_Pct": 22.56
+    },
+    {
+      "Product": "root vegetables",
+      "Purchase_Count": 1041,
+      "Transaction_Pct": 6.96,
+      "Share_of_Items_Pct": 2.74,
+      "Cumulative_Share_Pct": 25.3
+    },
+    {
+      "Product": "tropical fruit",
+      "Purchase_Count": 1014,
+      "Transaction_Pct": 6.78,
+      "Share_of_Items_Pct": 2.67,
+      "Cumulative_Share_Pct": 27.97
+    },
+    {
+      "Product": "bottled water",
+      "Purchase_Count": 908,
+      "Transaction_Pct": 6.07,
+      "Share_of_Items_Pct": 2.39,
+      "Cumulative_Share_Pct": 30.36
+    },
+    {
+      "Product": "sausage",
+      "Purchase_Count": 903,
+      "Transaction_Pct": 6.03,
+      "Share_of_Items_Pct": 2.38,
+      "Cumulative_Share_Pct": 32.74
+    },
+    {
+      "Product": "citrus fruit",
+      "Purchase_Count": 795,
+      "Transaction_Pct": 5.31,
+      "Share_of_Items_Pct": 2.09,
+      "Cumulative_Share_Pct": 34.83
+    }
+  ],
+  "top_10_pairs": [
+    {
+      "Product_A": "other vegetables",
+      "Product_B": "whole milk",
+      "Pair_Label": "other vegetables + whole milk",
+      "Co_Occurrence_Count": 222,
+      "Support_Pct": 1.484
+    },
+    {
+      "Product_A": "rolls/buns",
+      "Product_B": "whole milk",
+      "Pair_Label": "rolls/buns + whole milk",
+      "Co_Occurrence_Count": 209,
+      "Support_Pct": 1.397
+    },
+    {
+      "Product_A": "soda",
+      "Product_B": "whole milk",
+      "Pair_Label": "soda + whole milk",
+      "Co_Occurrence_Count": 174,
+      "Support_Pct": 1.163
+    },
+    {
+      "Product_A": "whole milk",
+      "Product_B": "yogurt",
+      "Pair_Label": "whole milk + yogurt",
+      "Co_Occurrence_Count": 167,
+      "Support_Pct": 1.116
+    },
+    {
+      "Product_A": "other vegetables",
+      "Product_B": "rolls/buns",
+      "Pair_Label": "other vegetables + rolls/buns",
+      "Co_Occurrence_Count": 158,
+      "Support_Pct": 1.056
+    },
+    {
+      "Product_A": "other vegetables",
+      "Product_B": "soda",
+      "Pair_Label": "other vegetables + soda",
+      "Co_Occurrence_Count": 145,
+      "Support_Pct": 0.969
+    },
+    {
+      "Product_A": "sausage",
+      "Product_B": "whole milk",
+      "Pair_Label": "sausage + whole milk",
+      "Co_Occurrence_Count": 134,
+      "Support_Pct": 0.896
+    },
+    {
+      "Product_A": "tropical fruit",
+      "Product_B": "whole milk",
+      "Pair_Label": "tropical fruit + whole milk",
+      "Co_Occurrence_Count": 123,
+      "Support_Pct": 0.822
+    },
+    {
+      "Product_A": "other vegetables",
+      "Product_B": "yogurt",
+      "Pair_Label": "other vegetables + yogurt",
+      "Co_Occurrence_Count": 121,
+      "Support_Pct": 0.809
+    },
+    {
+      "Product_A": "rolls/buns",
+      "Product_B": "soda",
+      "Pair_Label": "rolls/buns + soda",
+      "Co_Occurrence_Count": 121,
+      "Support_Pct": 0.809
+    }
+  ],
+  "top_15_rules": [
+    {
+      "antecedents_str": "whole milk, yogurt",
+      "consequents_str": "sausage",
+      "rule_str": "whole milk, yogurt -> sausage",
+      "support": 0.0014702933903628951,
+      "confidence": 0.1317365269461078,
+      "lift": 2.1829165589087607,
+      "leverage": 0.0007967479979096469,
+      "conviction": 1.082218898570497
+    },
+    {
+      "antecedents_str": "sausage, whole milk",
+      "consequents_str": "yogurt",
+      "rule_str": "sausage, whole milk -> yogurt",
+      "support": 0.0014702933903628951,
+      "confidence": 0.16417910447761194,
+      "lift": 1.9117602648237413,
+      "leverage": 0.000701215061130829,
+      "conviction": 1.0936810799973267
+    },
+    {
+      "antecedents_str": "sausage, yogurt",
+      "consequents_str": "whole milk",
+      "rule_str": "sausage, yogurt -> whole milk",
+      "support": 0.0014702933903628951,
+      "confidence": 0.2558139534883721,
+      "lift": 1.6198663504217148,
+      "leverage": 0.0005626299957994361,
+      "conviction": 1.1315411347991713
+    },
+    {
+      "antecedents_str": "flour",
+      "consequents_str": "tropical fruit",
+      "rule_str": "flour -> tropical fruit",
+      "support": 0.0010693042839002875,
+      "confidence": 0.10958904109589042,
+      "lift": 1.6171408500175626,
+      "leverage": 0.00040807289896020976,
+      "conviction": 1.0469691906703202
+    },
+    {
+      "antecedents_str": "processed cheese",
+      "consequents_str": "root vegetables",
+      "rule_str": "processed cheese -> root vegetables",
+      "support": 0.0010693042839002875,
+      "confidence": 0.10526315789473686,
+      "lift": 1.5130188583851563,
+      "leverage": 0.00036256868838923403,
+      "conviction": 1.0398905535615302
+    },
+    {
+      "antecedents_str": "soft cheese",
+      "consequents_str": "yogurt",
+      "rule_str": "soft cheese -> yogurt",
+      "support": 0.0012697988371315912,
+      "confidence": 0.12666666666666665,
+      "lift": 1.4749520103761347,
+      "leverage": 0.0004088902596330097,
+      "conviction": 1.0467040072892269
+    },
+    {
+      "antecedents_str": "detergent",
+      "consequents_str": "yogurt",
+      "rule_str": "detergent -> yogurt",
+      "support": 0.0010693042839002875,
+      "confidence": 0.12403100775193798,
+      "lift": 1.4442614544686756,
+      "leverage": 0.00032892290725150737,
+      "conviction": 1.043554632400038
+    },
+    {
+      "antecedents_str": "chewing gum",
+      "consequents_str": "yogurt",
+      "rule_str": "chewing gum -> yogurt",
+      "support": 0.001403461872619127,
+      "confidence": 0.11666666666666667,
+      "lift": 1.358508430609598,
+      "leverage": 0.0003703715796208294,
+      "conviction": 1.0348545279614243
+    },
+    {
+      "antecedents_str": "rolls/buns, sausage",
+      "consequents_str": "whole milk",
+      "rule_str": "rolls/buns, sausage -> whole milk",
+      "support": 0.0011361358016440553,
+      "confidence": 0.2125,
+      "lift": 1.345593525179856,
+      "leverage": 0.0002917977601896749,
+      "conviction": 1.0693042839002875
+    },
+    {
+      "antecedents_str": "processed cheese",
+      "consequents_str": "rolls/buns",
+      "rule_str": "processed cheese -> rolls/buns",
+      "support": 0.0014702933903628951,
+      "confidence": 0.14473684210526316,
+      "lift": 1.315733516659206,
+      "leverage": 0.0003528228906403267,
+      "conviction": 1.0406099147127017
+    },
+    {
+      "antecedents_str": "packaged fruit/vegetables",
+      "consequents_str": "rolls/buns",
+      "rule_str": "packaged fruit/vegetables -> rolls/buns",
+      "support": 0.0012029673193878234,
+      "confidence": 0.14173228346456695,
+      "lift": 1.2884205087972755,
+      "leverage": 0.0002692913097512037,
+      "conviction": 1.0369670263101582
+    },
+    {
+      "antecedents_str": "seasonal products",
+      "consequents_str": "rolls/buns",
+      "rule_str": "seasonal products -> rolls/buns",
+      "support": 0.0010024727661565194,
+      "confidence": 0.14150943396226415,
+      "lift": 1.2863946903872165,
+      "leverage": 0.00022318412819209666,
+      "conviction": 1.0366978473641575
+    },
+    {
+      "antecedents_str": "herbs",
+      "consequents_str": "yogurt",
+      "rule_str": "herbs -> yogurt",
+      "support": 0.0011361358016440553,
+      "confidence": 0.10759493670886075,
+      "lift": 1.2528739595133722,
+      "leverage": 0.00022931210001221614,
+      "conviction": 1.0243347301594523
+    },
+    {
+      "antecedents_str": "oil",
+      "consequents_str": "soda",
+      "rule_str": "oil -> soda",
+      "support": 0.001804450979081735,
+      "confidence": 0.12107623318385649,
+      "lift": 1.246843549298035,
+      "leverage": 0.000357235744983095,
+      "conviction": 1.0272720329192961
+    },
+    {
+      "antecedents_str": "sausage, whole milk",
+      "consequents_str": "soda",
+      "rule_str": "sausage, whole milk -> soda",
+      "support": 0.0010693042839002875,
+      "confidence": 0.11940298507462688,
+      "lift": 1.2296124333596987,
+      "leverage": 0.00019967719255850386,
+      "conviction": 1.0253200833241771
+    }
+  ],
+  "insights": {
+    "anchor_product": {
+      "name": "whole milk",
+      "count": 2363,
+      "transaction_pct": 15.79,
+      "top_5_products": [
+        "whole milk",
+        "other vegetables",
+        "rolls/buns",
+        "soda",
+        "yogurt"
+      ]
+    },
+    "top_frequent_pair": {
+      "items": "other vegetables, whole milk",
+      "support": 0.0148,
+      "support_pct": 1.484
+    },
+    "strongest_lift_rule": {
+      "rule": "whole milk, yogurt -> sausage",
+      "antecedent": "whole milk, yogurt",
+      "consequent": "sausage",
+      "support": 0.0015,
+      "confidence": 0.1317,
+      "lift": 2.1829
+    },
+    "highest_confidence_rule": {
+      "rule": "sausage, yogurt -> whole milk",
+      "antecedent": "sausage, yogurt",
+      "consequent": "whole milk",
+      "support": 0.0015,
+      "confidence": 0.2558,
+      "lift": 1.6199
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit local secrets and config caches
+.streamlit/secrets.toml
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+credentials.*
+
+# Temporary, log, and OS files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini

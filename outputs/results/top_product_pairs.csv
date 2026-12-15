@@ -1,0 +1,31 @@
+Product_A,Product_B,Pair_Label,Co_Occurrence_Count,Support_Pct
+other vegetables,whole milk,other vegetables + whole milk,222,1.484
+rolls/buns,whole milk,rolls/buns + whole milk,209,1.397
+soda,whole milk,soda + whole milk,174,1.163
+whole milk,yogurt,whole milk + yogurt,167,1.116
+other vegetables,rolls/buns,other vegetables + rolls/buns,158,1.056
+other vegetables,soda,other vegetables + soda,145,0.969
+sausage,whole milk,sausage + whole milk,134,0.896
+tropical fruit,whole milk,tropical fruit + whole milk,123,0.822
+other vegetables,yogurt,other vegetables + yogurt,121,0.809
+rolls/buns,soda,rolls/buns + soda,121,0.809
+rolls/buns,yogurt,rolls/buns + yogurt,117,0.782
+root vegetables,whole milk,root vegetables + whole milk,113,0.755
+bottled beer,whole milk,bottled beer + whole milk,107,0.715
+citrus fruit,whole milk,citrus fruit + whole milk,107,0.715
+bottled water,whole milk,bottled water + whole milk,107,0.715
+pip fruit,whole milk,pip fruit + whole milk,99,0.662
+pastry,whole milk,pastry + whole milk,97,0.648
+shopping bags,whole milk,shopping bags + whole milk,95,0.635
+other vegetables,tropical fruit,other vegetables + tropical fruit,94,0.628
+rolls/buns,tropical fruit,rolls/buns + tropical fruit,91,0.608
+canned beer,whole milk,canned beer + whole milk,90,0.601
+other vegetables,sausage,other vegetables + sausage,90,0.601
+sausage,soda,sausage + soda,89,0.595
+soda,yogurt,soda + yogurt,87,0.581
+sausage,yogurt,sausage + yogurt,86,0.575
+rolls/buns,root vegetables,rolls/buns + root vegetables,86,0.575
+newspapers,whole milk,newspapers + whole milk,84,0.561
+bottled water,other vegetables,bottled water + other vegetables,82,0.548
+soda,tropical fruit,soda + tropical fruit,81,0.541
+rolls/buns,sausage,rolls/buns + sausage,80,0.535

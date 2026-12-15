@@ -1,0 +1,751 @@
+support,itemsets,length,itemset_str,support_pct
+0.15792287642852368,frozenset({'whole milk'}),1,whole milk,15.792
+0.12210118291786407,frozenset({'other vegetables'}),1,other vegetables,12.21
+0.11000467820624206,frozenset({'rolls/buns'}),1,rolls/buns,11.0
+0.09710619528169484,frozenset({'soda'}),1,soda,9.711
+0.08587850030074183,frozenset({'yogurt'}),1,yogurt,8.588
+0.06957160997126245,frozenset({'root vegetables'}),1,root vegetables,6.957
+0.0677671589921807,frozenset({'tropical fruit'}),1,tropical fruit,6.777
+0.06068301811134131,frozenset({'bottled water'}),1,bottled water,6.068
+0.06034886052262247,frozenset({'sausage'}),1,sausage,6.035
+0.05313105660629553,frozenset({'citrus fruit'}),1,citrus fruit,5.313
+0.0517275947336764,frozenset({'pastry'}),1,pastry,5.173
+0.049054334023925686,frozenset({'pip fruit'}),1,pip fruit,4.905
+0.04758404063356279,frozenset({'shopping bags'}),1,shopping bags,4.758
+0.04691572545612511,frozenset({'canned beer'}),1,canned beer,4.692
+0.04531176903027468,frozenset({'bottled beer'}),1,bottled beer,4.531
+0.043707812604424245,frozenset({'whipped/sour cream'}),1,whipped/sour cream,4.371
+0.038895943326872955,frozenset({'newspapers'}),1,newspapers,3.89
+0.037759807525228894,frozenset({'frankfurter'}),1,frankfurter,3.776
+0.03762614448974136,frozenset({'brown bread'}),1,brown bread,3.763
+0.037091492347791216,frozenset({'domestic eggs'}),1,domestic eggs,3.709
+0.037091492347791216,frozenset({'pork'}),1,pork,3.709
+0.03522020985096572,frozenset({'butter'}),1,butter,3.522
+0.03401724253157789,frozenset({'fruit/vegetable juice'}),1,fruit/vegetable juice,3.402
+0.03395041101383412,frozenset({'beef'}),1,beef,3.395
+0.03368308494285905,frozenset({'curd'}),1,curd,3.368
+0.03221279155249616,frozenset({'margarine'}),1,margarine,3.221
+0.03161130789280225,frozenset({'coffee'}),1,coffee,3.161
+0.028002405934638777,frozenset({'frozen vegetables'}),1,frozen vegetables,2.8
+0.027868742899151238,frozenset({'chicken'}),1,chicken,2.787
+0.023992514870012697,frozenset({'white bread'}),1,white bread,2.399
+0.023658357281293858,frozenset({'cream cheese'}),1,cream cheese,2.366
+0.02359152576355009,frozenset({'chocolate'}),1,chocolate,2.359
+0.02359152576355009,frozenset({'dessert'}),1,dessert,2.359
+0.022121232373187194,frozenset({'napkins'}),1,napkins,2.212
+0.021853906302212123,frozenset({'hamburger meat'}),1,hamburger meat,2.185
+0.021787074784468355,frozenset({'berries'}),1,berries,2.179
+0.021386085678005748,frozenset({'uht-milk'}),1,uht-milk,2.139
+0.02024994987636169,frozenset({'onions'}),1,onions,2.025
+0.018779656485998796,frozenset({'salty snack'}),1,salty snack,1.878
+0.018512330415023724,frozenset({'waffles'}),1,waffles,1.851
+0.017910846755329814,frozenset({'long life bakery product'}),1,long life bakery product,1.791
+0.01771035220209851,frozenset({'sugar'}),1,sugar,1.771
+0.017576689166610975,frozenset({'butter milk'}),1,butter milk,1.758
+0.0171088685424046,frozenset({'ham'}),1,ham,1.711
+0.016841542471429525,frozenset({'meat'}),1,meat,1.684
+0.016774710953685757,frozenset({'frozen meals'}),1,frozen meals,1.677
+0.016574216400454454,frozenset({'beverages'}),1,beverages,1.657
+0.015972732740760543,frozenset({'specialty chocolate'}),1,specialty chocolate,1.597
+0.01577223818752924,frozenset({'misc. beverages'}),1,misc. beverages,1.577
+0.015170754527835327,frozenset({'ice cream'}),1,ice cream,1.517
+0.014903428456860256,frozenset({'oil'}),1,oil,1.49
+0.014836596939116486,"frozenset({'whole milk', 'other vegetables'})",2,"other vegetables, whole milk",1.484
+0.01470293390362895,frozenset({'hard cheese'}),1,hard cheese,1.47
+0.01443560783265388,frozenset({'grapes'}),1,grapes,1.444
+0.014368776314910112,frozenset({'candy'}),1,candy,1.437
+0.014034618726191272,frozenset({'sliced cheese'}),1,sliced cheese,1.403
+0.013967787208447505,frozenset({'specialty bar'}),1,specialty bar,1.397
+0.013967787208447505,"frozenset({'rolls/buns', 'whole milk'})",2,"rolls/buns, whole milk",1.397
+0.013700461137472432,frozenset({'hygiene articles'}),1,hygiene articles,1.37
+0.012029673193878232,frozenset({'chewing gum'}),1,chewing gum,1.203
+0.011829178640646929,frozenset({'cat food'}),1,cat food,1.183
+0.011695515605159393,frozenset({'white wine'}),1,white wine,1.17
+0.011628684087415625,"frozenset({'whole milk', 'soda'})",2,"soda, whole milk",1.163
+0.011160863463209249,"frozenset({'yogurt', 'whole milk'})",2,"whole milk, yogurt",1.116
+0.010559379803515338,frozenset({'herbs'}),1,herbs,1.056
+0.010559379803515338,"frozenset({'rolls/buns', 'other vegetables'})",2,"other vegetables, rolls/buns",1.056
+0.01049254828577157,frozenset({'red/blush wine'}),1,red/blush wine,1.049
+0.01015839069705273,frozenset({'processed cheese'}),1,processed cheese,1.016
+0.010024727661565194,frozenset({'soft cheese'}),1,soft cheese,1.002
+0.009757401590590123,frozenset({'flour'}),1,flour,0.976
+0.009690570072846355,"frozenset({'soda', 'other vegetables'})",2,"other vegetables, soda",0.969
+0.009490075519615051,frozenset({'semi-finished bread'}),1,semi-finished bread,0.949
+0.009022254895408675,frozenset({'dishes'}),1,dishes,0.902
+0.008955423377664907,frozenset({'pickled vegetables'}),1,pickled vegetables,0.896
+0.008955423377664907,"frozenset({'whole milk', 'sausage'})",2,"sausage, whole milk",0.896
+0.008621265788946068,frozenset({'detergent'}),1,detergent,0.862
+0.00848760275345853,frozenset({'packaged fruit/vegetables'}),1,packaged fruit/vegetables,0.849
+0.008220276682483459,"frozenset({'tropical fruit', 'whole milk'})",2,"tropical fruit, whole milk",0.822
+0.008086613646995923,frozenset({'baking powder'}),1,baking powder,0.809
+0.008086613646995923,frozenset({'pasta'}),1,pasta,0.809
+0.008086613646995923,"frozenset({'yogurt', 'other vegetables'})",2,"other vegetables, yogurt",0.809
+0.008086613646995923,"frozenset({'rolls/buns', 'soda'})",2,"rolls/buns, soda",0.809
+0.007819287576020852,frozenset({'pot plants'}),1,pot plants,0.782
+0.007819287576020852,"frozenset({'rolls/buns', 'yogurt'})",2,"rolls/buns, yogurt",0.782
+0.007685624540533315,frozenset({'canned fish'}),1,canned fish,0.769
+0.00755196150504578,"frozenset({'root vegetables', 'whole milk'})",2,"root vegetables, whole milk",0.755
+0.007150972398583172,"frozenset({'whole milk', 'bottled beer'})",2,"bottled beer, whole milk",0.715
+0.007150972398583172,"frozenset({'whole milk', 'bottled water'})",2,"bottled water, whole milk",0.715
+0.007150972398583172,"frozenset({'citrus fruit', 'whole milk'})",2,"citrus fruit, whole milk",0.715
+0.007084140880839404,frozenset({'seasonal products'}),1,seasonal products,0.708
+0.0068836463276081,frozenset({'liquor'}),1,liquor,0.688
+0.006816814809864332,frozenset({'frozen fish'}),1,frozen fish,0.682
+0.006683151774376796,frozenset({'spread cheese'}),1,spread cheese,0.668
+0.006616320256633028,"frozenset({'whole milk', 'pip fruit'})",2,"pip fruit, whole milk",0.662
+0.0065494887388892606,frozenset({'condensed milk'}),1,condensed milk,0.655
+0.006482657221145492,"frozenset({'whole milk', 'pastry'})",2,"pastry, whole milk",0.648
+0.006348994185657956,"frozenset({'whole milk', 'shopping bags'})",2,"shopping bags, whole milk",0.635
+0.006282162667914188,"frozenset({'tropical fruit', 'other vegetables'})",2,"other vegetables, tropical fruit",0.628
+0.006148499632426653,frozenset({'cake bar'}),1,cake bar,0.615
+0.006148499632426653,frozenset({'frozen dessert'}),1,frozen dessert,0.615
+0.006148499632426653,frozenset({'mustard'}),1,mustard,0.615
+0.006081668114682885,"frozenset({'tropical fruit', 'rolls/buns'})",2,"rolls/buns, tropical fruit",0.608
+0.006014836596939116,"frozenset({'canned beer', 'whole milk'})",2,"canned beer, whole milk",0.601
+0.006014836596939116,"frozenset({'other vegetables', 'sausage'})",2,"other vegetables, sausage",0.601
+0.005948005079195348,frozenset({'salt'}),1,salt,0.595
+0.005948005079195348,"frozenset({'soda', 'sausage'})",2,"sausage, soda",0.595
+0.005814342043707813,"frozenset({'yogurt', 'soda'})",2,"soda, yogurt",0.581
+0.005747510525964045,"frozenset({'root vegetables', 'rolls/buns'})",2,"rolls/buns, root vegetables",0.575
+0.005747510525964045,"frozenset({'yogurt', 'sausage'})",2,"sausage, yogurt",0.575
+0.005680679008220277,frozenset({'pet care'}),1,pet care,0.568
+0.005613847490476508,"frozenset({'whole milk', 'newspapers'})",2,"newspapers, whole milk",0.561
+0.005480184454988973,frozenset({'canned vegetables'}),1,canned vegetables,0.548
+0.005480184454988973,frozenset({'roll products'}),1,roll products,0.548
+0.005480184454988973,"frozenset({'other vegetables', 'bottled water'})",2,"bottled water, other vegetables",0.548
+0.005413352937245205,"frozenset({'tropical fruit', 'soda'})",2,"soda, tropical fruit",0.541
+0.005346521419501437,frozenset({'turkey'}),1,turkey,0.535
+0.005346521419501437,"frozenset({'rolls/buns', 'sausage'})",2,"rolls/buns, sausage",0.535
+0.005279689901757669,frozenset({'photo/film'}),1,photo/film,0.528
+0.005279689901757669,"frozenset({'domestic eggs', 'whole milk'})",2,"domestic eggs, whole milk",0.528
+0.005279689901757669,"frozenset({'frankfurter', 'whole milk'})",2,"frankfurter, whole milk",0.528
+0.005279689901757669,"frozenset({'root vegetables', 'other vegetables'})",2,"other vegetables, root vegetables",0.528
+0.005279689901757669,"frozenset({'root vegetables', 'soda'})",2,"root vegetables, soda",0.528
+0.005212858384013901,"frozenset({'tropical fruit', 'yogurt'})",2,"tropical fruit, yogurt",0.521
+0.005146026866270133,"frozenset({'frankfurter', 'other vegetables'})",2,"frankfurter, other vegetables",0.515
+0.005012363830782597,frozenset({'mayonnaise'}),1,mayonnaise,0.501
+0.005012363830782597,"frozenset({'pork', 'whole milk'})",2,"pork, whole milk",0.501
+0.004945532313038829,frozenset({'cling film/bags'}),1,cling film/bags,0.495
+0.004945532313038829,"frozenset({'other vegetables', 'pip fruit'})",2,"other vegetables, pip fruit",0.495
+0.004945532313038829,"frozenset({'shopping bags', 'other vegetables'})",2,"other vegetables, shopping bags",0.495
+0.004945532313038829,"frozenset({'rolls/buns', 'pip fruit'})",2,"pip fruit, rolls/buns",0.495
+0.004878700795295061,frozenset({'dish cleaner'}),1,dish cleaner,0.488
+0.0048118692775512934,frozenset({'frozen potato products'}),1,frozen potato products,0.481
+0.0048118692775512934,frozenset({'specialty cheese'}),1,specialty cheese,0.481
+0.0048118692775512934,"frozenset({'soda', 'bottled water'})",2,"bottled water, soda",0.481
+0.0048118692775512934,"frozenset({'citrus fruit', 'other vegetables'})",2,"citrus fruit, other vegetables",0.481
+0.004745037759807526,"frozenset({'rolls/buns', 'shopping bags'})",2,"rolls/buns, shopping bags",0.475
+0.004678206242063757,"frozenset({'whole milk', 'beef'})",2,"beef, whole milk",0.468
+0.004678206242063757,"frozenset({'bottled beer', 'other vegetables'})",2,"bottled beer, other vegetables",0.468
+0.004678206242063757,"frozenset({'rolls/buns', 'bottled water'})",2,"bottled water, rolls/buns",0.468
+0.004678206242063757,"frozenset({'butter', 'whole milk'})",2,"butter, whole milk",0.468
+0.004678206242063757,"frozenset({'citrus fruit', 'rolls/buns'})",2,"citrus fruit, rolls/buns",0.468
+0.004611374724319989,frozenset({'flower (seeds)'}),1,flower (seeds),0.461
+0.004611374724319989,"frozenset({'citrus fruit', 'yogurt'})",2,"citrus fruit, yogurt",0.461
+0.004611374724319989,"frozenset({'whipped/sour cream', 'whole milk'})",2,"whipped/sour cream, whole milk",0.461
+0.004544543206576221,frozenset({'sweet spreads'}),1,sweet spreads,0.454
+0.004477711688832453,frozenset({'dog food'}),1,dog food,0.448
+0.004477711688832453,frozenset({'liquor (appetizer)'}),1,liquor (appetizer),0.448
+0.004477711688832453,"frozenset({'brown bread', 'whole milk'})",2,"brown bread, whole milk",0.448
+0.004410880171088686,frozenset({'candles'}),1,candles,0.441
+0.004410880171088686,"frozenset({'fruit/vegetable juice', 'whole milk'})",2,"fruit/vegetable juice, whole milk",0.441
+0.004410880171088686,"frozenset({'soda', 'shopping bags'})",2,"shopping bags, soda",0.441
+0.00427721713560115,frozenset({'finished products'}),1,finished products,0.428
+0.00427721713560115,"frozenset({'root vegetables', 'yogurt'})",2,"root vegetables, yogurt",0.428
+0.004210385617857381,"frozenset({'canned beer', 'rolls/buns'})",2,"canned beer, rolls/buns",0.421
+0.004143554100113613,"frozenset({'curd', 'whole milk'})",2,"curd, whole milk",0.414
+0.004143554100113613,"frozenset({'whipped/sour cream', 'other vegetables'})",2,"other vegetables, whipped/sour cream",0.414
+0.0040767225823698456,"frozenset({'margarine', 'whole milk'})",2,"margarine, whole milk",0.408
+0.0040767225823698456,"frozenset({'soda', 'pastry'})",2,"pastry, soda",0.408
+0.004009891064626078,frozenset({'chocolate marshmallow'}),1,chocolate marshmallow,0.401
+0.004009891064626078,frozenset({'instant food products'}),1,instant food products,0.401
+0.004009891064626078,frozenset({'zwieback'}),1,zwieback,0.401
+0.004009891064626078,"frozenset({'rolls/buns', 'bottled beer'})",2,"bottled beer, rolls/buns",0.401
+0.004009891064626078,"frozenset({'canned beer', 'other vegetables'})",2,"canned beer, other vegetables",0.401
+0.00394305954688231,frozenset({'instant coffee'}),1,instant coffee,0.394
+0.00394305954688231,"frozenset({'pork', 'other vegetables'})",2,"other vegetables, pork",0.394
+0.00394305954688231,"frozenset({'rolls/buns', 'pastry'})",2,"pastry, rolls/buns",0.394
+0.00394305954688231,"frozenset({'soda', 'pip fruit'})",2,"pip fruit, soda",0.394
+0.0038762280291385416,"frozenset({'canned beer', 'yogurt'})",2,"canned beer, yogurt",0.388
+0.003809396511394774,"frozenset({'yogurt', 'bottled water'})",2,"bottled water, yogurt",0.381
+0.003809396511394774,"frozenset({'whole milk', 'coffee'})",2,"coffee, whole milk",0.381
+0.003809396511394774,"frozenset({'whole milk', 'frozen vegetables'})",2,"frozen vegetables, whole milk",0.381
+0.003742564993651006,"frozenset({'citrus fruit', 'soda'})",2,"citrus fruit, soda",0.374
+0.003742564993651006,"frozenset({'fruit/vegetable juice', 'rolls/buns'})",2,"fruit/vegetable juice, rolls/buns",0.374
+0.0036757334759072377,"frozenset({'frankfurter', 'rolls/buns'})",2,"frankfurter, rolls/buns",0.368
+0.0036757334759072377,"frozenset({'other vegetables', 'newspapers'})",2,"newspapers, other vegetables",0.368
+0.0036757334759072377,"frozenset({'other vegetables', 'pastry'})",2,"other vegetables, pastry",0.368
+0.0036757334759072377,"frozenset({'root vegetables', 'tropical fruit'})",2,"root vegetables, tropical fruit",0.368
+0.00360890195816347,"frozenset({'yogurt', 'pastry'})",2,"pastry, yogurt",0.361
+0.00360890195816347,"frozenset({'yogurt', 'pip fruit'})",2,"pip fruit, yogurt",0.361
+0.003542070440419702,"frozenset({'tropical fruit', 'bottled water'})",2,"bottled water, tropical fruit",0.354
+0.003542070440419702,"frozenset({'curd', 'other vegetables'})",2,"curd, other vegetables",0.354
+0.003542070440419702,"frozenset({'domestic eggs', 'other vegetables'})",2,"domestic eggs, other vegetables",0.354
+0.003542070440419702,"frozenset({'yogurt', 'shopping bags'})",2,"shopping bags, yogurt",0.354
+0.0034752389226759338,"frozenset({'root vegetables', 'bottled water'})",2,"bottled water, root vegetables",0.348
+0.003408407404932166,frozenset({'vinegar'}),1,vinegar,0.341
+0.003408407404932166,"frozenset({'yogurt', 'bottled beer'})",2,"bottled beer, yogurt",0.341
+0.003408407404932166,"frozenset({'whole milk', 'chicken'})",2,"chicken, whole milk",0.341
+0.003408407404932166,"frozenset({'rolls/buns', 'domestic eggs'})",2,"domestic eggs, rolls/buns",0.341
+0.003408407404932166,"frozenset({'rolls/buns', 'pork'})",2,"pork, rolls/buns",0.341
+0.003408407404932166,"frozenset({'whipped/sour cream', 'soda'})",2,"soda, whipped/sour cream",0.341
+0.003341575887188398,frozenset({'liver loaf'}),1,liver loaf,0.334
+0.003341575887188398,"frozenset({'bottled beer', 'sausage'})",2,"bottled beer, sausage",0.334
+0.003341575887188398,"frozenset({'brown bread', 'rolls/buns'})",2,"brown bread, rolls/buns",0.334
+0.003341575887188398,"frozenset({'root vegetables', 'sausage'})",2,"root vegetables, sausage",0.334
+0.003341575887188398,"frozenset({'root vegetables', 'shopping bags'})",2,"root vegetables, shopping bags",0.334
+0.0032747443694446303,frozenset({'rice'}),1,rice,0.327
+0.003207912851700862,frozenset({'popcorn'}),1,popcorn,0.321
+0.003207912851700862,frozenset({'soups'}),1,soups,0.321
+0.003207912851700862,"frozenset({'margarine', 'other vegetables'})",2,"margarine, other vegetables",0.321
+0.003207912851700862,"frozenset({'sausage', 'pastry'})",2,"pastry, sausage",0.321
+0.003141081333957094,"frozenset({'bottled water', 'sausage'})",2,"bottled water, sausage",0.314
+0.003141081333957094,"frozenset({'butter', 'soda'})",2,"butter, soda",0.314
+0.003141081333957094,"frozenset({'canned beer', 'soda'})",2,"canned beer, soda",0.314
+0.003141081333957094,"frozenset({'other vegetables', 'frozen vegetables'})",2,"frozen vegetables, other vegetables",0.314
+0.003141081333957094,"frozenset({'white bread', 'whole milk'})",2,"white bread, whole milk",0.314
+0.0030742498162133263,frozenset({'curd cheese'}),1,curd cheese,0.307
+0.0030742498162133263,frozenset({'sparkling wine'}),1,sparkling wine,0.307
+0.0030742498162133263,"frozenset({'brown bread', 'other vegetables'})",2,"brown bread, other vegetables",0.307
+0.0030742498162133263,"frozenset({'frankfurter', 'soda'})",2,"frankfurter, soda",0.307
+0.0030742498162133263,"frozenset({'hamburger meat', 'whole milk'})",2,"hamburger meat, whole milk",0.307
+0.0030742498162133263,"frozenset({'pork', 'yogurt'})",2,"pork, yogurt",0.307
+0.0030742498162133263,"frozenset({'tropical fruit', 'sausage'})",2,"sausage, tropical fruit",0.307
+0.003007418298469558,frozenset({'house keeping products'}),1,house keeping products,0.301
+0.003007418298469558,"frozenset({'rolls/buns', 'margarine'})",2,"margarine, rolls/buns",0.301
+0.003007418298469558,"frozenset({'rolls/buns', 'newspapers'})",2,"newspapers, rolls/buns",0.301
+0.003007418298469558,"frozenset({'pork', 'soda'})",2,"pork, soda",0.301
+0.0029405867807257902,frozenset({'sauces'}),1,sauces,0.294
+0.0029405867807257902,"frozenset({'bottled beer', 'soda'})",2,"bottled beer, soda",0.294
+0.0029405867807257902,"frozenset({'whole milk', 'chocolate'})",2,"chocolate, whole milk",0.294
+0.0029405867807257902,"frozenset({'curd', 'sausage'})",2,"curd, sausage",0.294
+0.0029405867807257902,"frozenset({'fruit/vegetable juice', 'other vegetables'})",2,"fruit/vegetable juice, other vegetables",0.294
+0.0029405867807257902,"frozenset({'whole milk', 'onions'})",2,"onions, whole milk",0.294
+0.0029405867807257902,"frozenset({'whipped/sour cream', 'rolls/buns'})",2,"rolls/buns, whipped/sour cream",0.294
+0.0029405867807257902,"frozenset({'whipped/sour cream', 'yogurt'})",2,"whipped/sour cream, yogurt",0.294
+0.0028737552629820224,"frozenset({'bottled water', 'pastry'})",2,"bottled water, pastry",0.287
+0.0028737552629820224,"frozenset({'brown bread', 'soda'})",2,"brown bread, soda",0.287
+0.0028737552629820224,"frozenset({'butter', 'other vegetables'})",2,"butter, other vegetables",0.287
+0.0028737552629820224,"frozenset({'butter', 'rolls/buns'})",2,"butter, rolls/buns",0.287
+0.0028737552629820224,"frozenset({'rolls/buns', 'chicken'})",2,"chicken, rolls/buns",0.287
+0.0028737552629820224,"frozenset({'tropical fruit', 'citrus fruit'})",2,"citrus fruit, tropical fruit",0.287
+0.0028737552629820224,"frozenset({'whole milk', 'cream cheese'})",2,"cream cheese, whole milk",0.287
+0.0028737552629820224,"frozenset({'yogurt', 'newspapers'})",2,"newspapers, yogurt",0.287
+0.0028737552629820224,"frozenset({'root vegetables', 'pastry'})",2,"pastry, root vegetables",0.287
+0.002806923745238254,frozenset({'cereals'}),1,cereals,0.281
+0.002806923745238254,"frozenset({'beef', 'other vegetables'})",2,"beef, other vegetables",0.281
+0.002806923745238254,"frozenset({'rolls/buns', 'chocolate'})",2,"chocolate, rolls/buns",0.281
+0.002806923745238254,"frozenset({'curd', 'soda'})",2,"curd, soda",0.281
+0.002806923745238254,"frozenset({'tropical fruit', 'pastry'})",2,"pastry, tropical fruit",0.281
+0.0027400922274944863,frozenset({'softener'}),1,softener,0.274
+0.0027400922274944863,"frozenset({'rolls/buns', 'curd'})",2,"curd, rolls/buns",0.274
+0.0027400922274944863,"frozenset({'rolls/buns', 'frozen vegetables'})",2,"frozen vegetables, rolls/buns",0.274
+0.0027400922274944863,"frozenset({'ham', 'whole milk'})",2,"ham, whole milk",0.274
+0.0027400922274944863,"frozenset({'tropical fruit', 'shopping bags'})",2,"shopping bags, tropical fruit",0.274
+0.0026732607097507185,frozenset({'female sanitary products'}),1,female sanitary products,0.267
+0.0026732607097507185,frozenset({'spices'}),1,spices,0.267
+0.0026732607097507185,"frozenset({'berries', 'other vegetables'})",2,"berries, other vegetables",0.267
+0.0026732607097507185,"frozenset({'root vegetables', 'pip fruit'})",2,"pip fruit, root vegetables",0.267
+0.0026064291920069507,"frozenset({'citrus fruit', 'bottled water'})",2,"bottled water, citrus fruit",0.261
+0.0026064291920069507,"frozenset({'other vegetables', 'coffee'})",2,"coffee, other vegetables",0.261
+0.0026064291920069507,"frozenset({'margarine', 'soda'})",2,"margarine, soda",0.261
+0.0026064291920069507,"frozenset({'white bread', 'other vegetables'})",2,"other vegetables, white bread",0.261
+0.0026064291920069507,"frozenset({'waffles', 'whole milk'})",2,"waffles, whole milk",0.261
+0.0025395976742631824,frozenset({'brandy'}),1,brandy,0.254
+0.0025395976742631824,"frozenset({'bottled beer', 'bottled water'})",2,"bottled beer, bottled water",0.254
+0.0025395976742631824,"frozenset({'tropical fruit', 'bottled beer'})",2,"bottled beer, tropical fruit",0.254
+0.0025395976742631824,"frozenset({'canned beer', 'tropical fruit'})",2,"canned beer, tropical fruit",0.254
+0.0025395976742631824,"frozenset({'domestic eggs', 'soda'})",2,"domestic eggs, soda",0.254
+0.0025395976742631824,"frozenset({'frankfurter', 'yogurt'})",2,"frankfurter, yogurt",0.254
+0.0025395976742631824,"frozenset({'root vegetables', 'newspapers'})",2,"newspapers, root vegetables",0.254
+0.0025395976742631824,"frozenset({'whole milk', 'uht-milk'})",2,"uht-milk, whole milk",0.254
+0.0024727661565194146,frozenset({'male cosmetics'}),1,male cosmetics,0.247
+0.0024727661565194146,"frozenset({'root vegetables', 'bottled beer'})",2,"bottled beer, root vegetables",0.247
+0.0024727661565194146,"frozenset({'canned beer', 'sausage'})",2,"canned beer, sausage",0.247
+0.0024727661565194146,"frozenset({'soda', 'coffee'})",2,"coffee, soda",0.247
+0.0024727661565194146,"frozenset({'root vegetables', 'whipped/sour cream'})",2,"root vegetables, whipped/sour cream",0.247
+0.0024727661565194146,"frozenset({'sugar', 'whole milk'})",2,"sugar, whole milk",0.247
+0.0024727661565194146,"frozenset({'tropical fruit', 'whipped/sour cream'})",2,"tropical fruit, whipped/sour cream",0.247
+0.0024059346387756467,"frozenset({'canned beer', 'brown bread'})",2,"brown bread, canned beer",0.241
+0.0024059346387756467,"frozenset({'rolls/buns', 'coffee'})",2,"coffee, rolls/buns",0.241
+0.0024059346387756467,"frozenset({'whole milk', 'dessert'})",2,"dessert, whole milk",0.241
+0.0024059346387756467,"frozenset({'whole milk', 'long life bakery product'})",2,"long life bakery product, whole milk",0.241
+0.0024059346387756467,"frozenset({'whole milk', 'napkins'})",2,"napkins, whole milk",0.241
+0.0023391031210318785,frozenset({'meat spreads'}),1,meat spreads,0.234
+0.0023391031210318785,"frozenset({'brown bread', 'yogurt'})",2,"brown bread, yogurt",0.234
+0.0023391031210318785,"frozenset({'soda', 'newspapers'})",2,"newspapers, soda",0.234
+0.0022722716032881106,frozenset({'jam'}),1,jam,0.227
+0.0022722716032881106,"frozenset({'berries', 'whole milk'})",2,"berries, whole milk",0.227
+0.0022722716032881106,"frozenset({'curd', 'yogurt'})",2,"curd, yogurt",0.227
+0.002205440085544343,frozenset({'dental care'}),1,dental care,0.221
+0.002205440085544343,frozenset({'nuts/prunes'}),1,nuts/prunes,0.221
+0.002205440085544343,"frozenset({'yogurt', 'beef'})",2,"beef, yogurt",0.221
+0.002205440085544343,"frozenset({'frankfurter', 'bottled water'})",2,"bottled water, frankfurter",0.221
+0.002205440085544343,"frozenset({'butter', 'yogurt'})",2,"butter, yogurt",0.221
+0.002205440085544343,"frozenset({'chicken', 'other vegetables'})",2,"chicken, other vegetables",0.221
+0.002205440085544343,"frozenset({'root vegetables', 'citrus fruit'})",2,"citrus fruit, root vegetables",0.221
+0.002205440085544343,"frozenset({'root vegetables', 'frankfurter'})",2,"frankfurter, root vegetables",0.221
+0.002205440085544343,"frozenset({'fruit/vegetable juice', 'yogurt'})",2,"fruit/vegetable juice, yogurt",0.221
+0.002205440085544343,"frozenset({'hamburger meat', 'other vegetables'})",2,"hamburger meat, other vegetables",0.221
+0.002205440085544343,"frozenset({'whole milk', 'meat'})",2,"meat, whole milk",0.221
+0.002205440085544343,"frozenset({'salty snack', 'other vegetables'})",2,"other vegetables, salty snack",0.221
+0.002205440085544343,"frozenset({'pip fruit', 'pastry'})",2,"pastry, pip fruit",0.221
+0.002138608567800575,frozenset({'ketchup'}),1,ketchup,0.214
+0.002138608567800575,frozenset({'rum'}),1,rum,0.214
+0.002138608567800575,"frozenset({'domestic eggs', 'bottled water'})",2,"bottled water, domestic eggs",0.214
+0.002138608567800575,"frozenset({'whole milk', 'candy'})",2,"candy, whole milk",0.214
+0.002138608567800575,"frozenset({'soda', 'chicken'})",2,"chicken, soda",0.214
+0.002138608567800575,"frozenset({'citrus fruit', 'pastry'})",2,"citrus fruit, pastry",0.214
+0.002138608567800575,"frozenset({'cream cheese', 'other vegetables'})",2,"cream cheese, other vegetables",0.214
+0.002138608567800575,"frozenset({'tropical fruit', 'domestic eggs'})",2,"domestic eggs, tropical fruit",0.214
+0.002138608567800575,"frozenset({'frozen meals', 'other vegetables'})",2,"frozen meals, other vegetables",0.214
+0.002138608567800575,"frozenset({'root vegetables', 'frozen vegetables'})",2,"frozen vegetables, root vegetables",0.214
+0.002138608567800575,"frozenset({'fruit/vegetable juice', 'soda'})",2,"fruit/vegetable juice, soda",0.214
+0.002138608567800575,"frozenset({'fruit/vegetable juice', 'tropical fruit'})",2,"fruit/vegetable juice, tropical fruit",0.214
+0.002138608567800575,"frozenset({'margarine', 'yogurt'})",2,"margarine, yogurt",0.214
+0.002138608567800575,"frozenset({'meat', 'other vegetables'})",2,"meat, other vegetables",0.214
+0.002138608567800575,"frozenset({'other vegetables', 'napkins'})",2,"napkins, other vegetables",0.214
+0.002138608567800575,"frozenset({'other vegetables', 'uht-milk'})",2,"other vegetables, uht-milk",0.214
+0.002138608567800575,"frozenset({'pip fruit', 'sausage'})",2,"pip fruit, sausage",0.214
+0.002138608567800575,"frozenset({'white bread', 'rolls/buns'})",2,"rolls/buns, white bread",0.214
+0.002138608567800575,"frozenset({'whipped/sour cream', 'sausage'})",2,"sausage, whipped/sour cream",0.214
+0.0020717770500568067,frozenset({'cleaner'}),1,cleaner,0.207
+0.0020717770500568067,"frozenset({'bottled beer', 'pastry'})",2,"bottled beer, pastry",0.207
+0.0020717770500568067,"frozenset({'canned beer', 'root vegetables'})",2,"canned beer, root vegetables",0.207
+0.0020717770500568067,"frozenset({'citrus fruit', 'whipped/sour cream'})",2,"citrus fruit, whipped/sour cream",0.207
+0.0020717770500568067,"frozenset({'yogurt', 'coffee'})",2,"coffee, yogurt",0.207
+0.0020717770500568067,"frozenset({'other vegetables', 'dessert'})",2,"dessert, other vegetables",0.207
+0.0020717770500568067,"frozenset({'domestic eggs', 'yogurt'})",2,"domestic eggs, yogurt",0.207
+0.0020717770500568067,"frozenset({'frozen vegetables', 'sausage'})",2,"frozen vegetables, sausage",0.207
+0.0020717770500568067,"frozenset({'yogurt', 'frozen vegetables'})",2,"frozen vegetables, yogurt",0.207
+0.0020717770500568067,"frozenset({'tropical fruit', 'pip fruit'})",2,"pip fruit, tropical fruit",0.207
+0.002004945532313039,frozenset({'kitchen towels'}),1,kitchen towels,0.2
+0.002004945532313039,"frozenset({'pip fruit', 'bottled water'})",2,"bottled water, pip fruit",0.2
+0.002004945532313039,"frozenset({'shopping bags', 'bottled water'})",2,"bottled water, shopping bags",0.2
+0.002004945532313039,"frozenset({'brown bread', 'pastry'})",2,"brown bread, pastry",0.2
+0.002004945532313039,"frozenset({'root vegetables', 'butter'})",2,"butter, root vegetables",0.2
+0.002004945532313039,"frozenset({'root vegetables', 'coffee'})",2,"coffee, root vegetables",0.2
+0.002004945532313039,"frozenset({'rolls/buns', 'dessert'})",2,"dessert, rolls/buns",0.2
+0.002004945532313039,"frozenset({'root vegetables', 'domestic eggs'})",2,"domestic eggs, root vegetables",0.2
+0.002004945532313039,"frozenset({'soda', 'frozen vegetables'})",2,"frozen vegetables, soda",0.2
+0.002004945532313039,"frozenset({'newspapers', 'pastry'})",2,"newspapers, pastry",0.2
+0.0019381140145692708,frozenset({'artif. sweetener'}),1,artif. sweetener,0.194
+0.0019381140145692708,frozenset({'fish'}),1,fish,0.194
+0.0019381140145692708,frozenset({'light bulbs'}),1,light bulbs,0.194
+0.0019381140145692708,frozenset({'specialty fat'}),1,specialty fat,0.194
+0.0019381140145692708,"frozenset({'beverages', 'whole milk'})",2,"beverages, whole milk",0.194
+0.0019381140145692708,"frozenset({'curd', 'bottled water'})",2,"bottled water, curd",0.194
+0.0019381140145692708,"frozenset({'butter', 'citrus fruit'})",2,"butter, citrus fruit",0.194
+0.0019381140145692708,"frozenset({'butter', 'sausage'})",2,"butter, sausage",0.194
+0.0019381140145692708,"frozenset({'whole milk', 'frozen meals'})",2,"frozen meals, whole milk",0.194
+0.0019381140145692708,"frozenset({'whole milk', 'grapes'})",2,"grapes, whole milk",0.194
+0.0019381140145692708,"frozenset({'hamburger meat', 'rolls/buns'})",2,"hamburger meat, rolls/buns",0.194
+0.0019381140145692708,"frozenset({'ice cream', 'whole milk'})",2,"ice cream, whole milk",0.194
+0.0019381140145692708,"frozenset({'root vegetables', 'margarine'})",2,"margarine, root vegetables",0.194
+0.0019381140145692708,"frozenset({'whole milk', 'oil'})",2,"oil, whole milk",0.194
+0.0019381140145692708,"frozenset({'salty snack', 'rolls/buns'})",2,"rolls/buns, salty snack",0.194
+0.0019381140145692708,"frozenset({'salty snack', 'whole milk'})",2,"salty snack, whole milk",0.194
+0.0019381140145692708,"frozenset({'shopping bags', 'sausage'})",2,"sausage, shopping bags",0.194
+0.001871282496825503,"frozenset({'beverages', 'soda'})",2,"beverages, soda",0.187
+0.001871282496825503,"frozenset({'canned beer', 'bottled beer'})",2,"bottled beer, canned beer",0.187
+0.001871282496825503,"frozenset({'canned beer', 'newspapers'})",2,"canned beer, newspapers",0.187
+0.001871282496825503,"frozenset({'canned beer', 'pastry'})",2,"canned beer, pastry",0.187
+0.001871282496825503,"frozenset({'canned beer', 'shopping bags'})",2,"canned beer, shopping bags",0.187
+0.001871282496825503,"frozenset({'chocolate', 'other vegetables'})",2,"chocolate, other vegetables",0.187
+0.001871282496825503,"frozenset({'rolls/buns', 'cream cheese'})",2,"cream cheese, rolls/buns",0.187
+0.001871282496825503,"frozenset({'tropical fruit', 'curd'})",2,"curd, tropical fruit",0.187
+0.001871282496825503,"frozenset({'whole milk', 'hard cheese'})",2,"hard cheese, whole milk",0.187
+0.001871282496825503,"frozenset({'margarine', 'sausage'})",2,"margarine, sausage",0.187
+0.001871282496825503,"frozenset({'tropical fruit', 'newspapers'})",2,"newspapers, tropical fruit",0.187
+0.001871282496825503,"frozenset({'shopping bags', 'pip fruit'})",2,"pip fruit, shopping bags",0.187
+0.001804450979081735,frozenset({'snack products'}),1,snack products,0.18
+0.001804450979081735,frozenset({'tea'}),1,tea,0.18
+0.001804450979081735,"frozenset({'citrus fruit', 'beef'})",2,"beef, citrus fruit",0.18
+0.001804450979081735,"frozenset({'soda', 'beef'})",2,"beef, soda",0.18
+0.001804450979081735,"frozenset({'butter', 'bottled water'})",2,"bottled water, butter",0.18
+0.001804450979081735,"frozenset({'newspapers', 'bottled water'})",2,"bottled water, newspapers",0.18
+0.001804450979081735,"frozenset({'whipped/sour cream', 'bottled water'})",2,"bottled water, whipped/sour cream",0.18
+0.001804450979081735,"frozenset({'brown bread', 'sausage'})",2,"brown bread, sausage",0.18
+0.001804450979081735,"frozenset({'yogurt', 'chicken'})",2,"chicken, yogurt",0.18
+0.001804450979081735,"frozenset({'citrus fruit', 'shopping bags'})",2,"citrus fruit, shopping bags",0.18
+0.001804450979081735,"frozenset({'domestic eggs', 'sausage'})",2,"domestic eggs, sausage",0.18
+0.001804450979081735,"frozenset({'frankfurter', 'pip fruit'})",2,"frankfurter, pip fruit",0.18
+0.001804450979081735,"frozenset({'root vegetables', 'fruit/vegetable juice'})",2,"fruit/vegetable juice, root vegetables",0.18
+0.001804450979081735,"frozenset({'fruit/vegetable juice', 'sausage'})",2,"fruit/vegetable juice, sausage",0.18
+0.001804450979081735,"frozenset({'newspapers', 'sausage'})",2,"newspapers, sausage",0.18
+0.001804450979081735,"frozenset({'shopping bags', 'newspapers'})",2,"newspapers, shopping bags",0.18
+0.001804450979081735,"frozenset({'other vegetables', 'oil'})",2,"oil, other vegetables",0.18
+0.001804450979081735,"frozenset({'soda', 'oil'})",2,"oil, soda",0.18
+0.001804450979081735,"frozenset({'rolls/buns', 'uht-milk'})",2,"rolls/buns, uht-milk",0.18
+0.0017376194613379669,"frozenset({'beverages', 'other vegetables'})",2,"beverages, other vegetables",0.174
+0.0017376194613379669,"frozenset({'bottled beer', 'newspapers'})",2,"bottled beer, newspapers",0.174
+0.0017376194613379669,"frozenset({'brown bread', 'citrus fruit'})",2,"brown bread, citrus fruit",0.174
+0.0017376194613379669,"frozenset({'frankfurter', 'citrus fruit'})",2,"citrus fruit, frankfurter",0.174
+0.0017376194613379669,"frozenset({'frankfurter', 'pastry'})",2,"frankfurter, pastry",0.174
+0.0017376194613379669,"frozenset({'whole milk', 'hygiene articles'})",2,"hygiene articles, whole milk",0.174
+0.0017376194613379669,"frozenset({'ice cream', 'rolls/buns'})",2,"ice cream, rolls/buns",0.174
+0.0017376194613379669,"frozenset({'napkins', 'pastry'})",2,"napkins, pastry",0.174
+0.0017376194613379669,"frozenset({'rolls/buns', 'napkins'})",2,"napkins, rolls/buns",0.174
+0.0017376194613379669,"frozenset({'yogurt', 'napkins'})",2,"napkins, yogurt",0.174
+0.0017376194613379669,"frozenset({'rolls/buns', 'onions'})",2,"onions, rolls/buns",0.174
+0.0017376194613379669,"frozenset({'waffles', 'other vegetables'})",2,"other vegetables, waffles",0.174
+0.0017376194613379669,"frozenset({'root vegetables', 'pork'})",2,"pork, root vegetables",0.174
+0.001670787943594199,"frozenset({'beef', 'newspapers'})",2,"beef, newspapers",0.167
+0.001670787943594199,"frozenset({'root vegetables', 'beef'})",2,"beef, root vegetables",0.167
+0.001670787943594199,"frozenset({'berries', 'rolls/buns'})",2,"berries, rolls/buns",0.167
+0.001670787943594199,"frozenset({'butter', 'bottled beer'})",2,"bottled beer, butter",0.167
+0.001670787943594199,"frozenset({'citrus fruit', 'bottled beer'})",2,"bottled beer, citrus fruit",0.167
+0.001670787943594199,"frozenset({'domestic eggs', 'bottled beer'})",2,"bottled beer, domestic eggs",0.167
+0.001670787943594199,"frozenset({'frankfurter', 'bottled beer'})",2,"bottled beer, frankfurter",0.167
+0.001670787943594199,"frozenset({'fruit/vegetable juice', 'bottled beer'})",2,"bottled beer, fruit/vegetable juice",0.167
+0.001670787943594199,"frozenset({'brown bread', 'pip fruit'})",2,"brown bread, pip fruit",0.167
+0.001670787943594199,"frozenset({'brown bread', 'pork'})",2,"brown bread, pork",0.167
+0.001670787943594199,"frozenset({'butter milk', 'whole milk'})",2,"butter milk, whole milk",0.167
+0.001670787943594199,"frozenset({'canned beer', 'pork'})",2,"canned beer, pork",0.167
+0.001670787943594199,"frozenset({'whole milk', 'cat food'})",2,"cat food, whole milk",0.167
+0.001670787943594199,"frozenset({'chewing gum', 'whole milk'})",2,"chewing gum, whole milk",0.167
+0.001670787943594199,"frozenset({'soda', 'chocolate'})",2,"chocolate, soda",0.167
+0.001670787943594199,"frozenset({'whipped/sour cream', 'curd'})",2,"curd, whipped/sour cream",0.167
+0.001670787943594199,"frozenset({'hamburger meat', 'soda'})",2,"hamburger meat, soda",0.167
+0.001670787943594199,"frozenset({'hamburger meat', 'yogurt'})",2,"hamburger meat, yogurt",0.167
+0.001670787943594199,"frozenset({'hard cheese', 'other vegetables'})",2,"hard cheese, other vegetables",0.167
+0.001670787943594199,"frozenset({'rolls/buns', 'hard cheese'})",2,"hard cheese, rolls/buns",0.167
+0.001670787943594199,"frozenset({'rolls/buns', 'long life bakery product'})",2,"long life bakery product, rolls/buns",0.167
+0.001670787943594199,"frozenset({'specialty bar', 'other vegetables'})",2,"other vegetables, specialty bar",0.167
+0.001670787943594199,"frozenset({'specialty chocolate', 'other vegetables'})",2,"other vegetables, specialty chocolate",0.167
+0.001670787943594199,"frozenset({'whipped/sour cream', 'pip fruit'})",2,"pip fruit, whipped/sour cream",0.167
+0.001670787943594199,"frozenset({'semi-finished bread', 'whole milk'})",2,"semi-finished bread, whole milk",0.167
+0.001670787943594199,"frozenset({'specialty bar', 'whole milk'})",2,"specialty bar, whole milk",0.167
+0.001603956425850431,"frozenset({'rolls/buns', 'beef'})",2,"beef, rolls/buns",0.16
+0.001603956425850431,"frozenset({'canned beer', 'pip fruit'})",2,"canned beer, pip fruit",0.16
+0.001603956425850431,"frozenset({'yogurt', 'chocolate'})",2,"chocolate, yogurt",0.16
+0.001603956425850431,"frozenset({'citrus fruit', 'frozen vegetables'})",2,"citrus fruit, frozen vegetables",0.16
+0.001603956425850431,"frozenset({'root vegetables', 'cream cheese'})",2,"cream cheese, root vegetables",0.16
+0.001603956425850431,"frozenset({'yogurt', 'cream cheese'})",2,"cream cheese, yogurt",0.16
+0.001603956425850431,"frozenset({'frankfurter', 'margarine'})",2,"frankfurter, margarine",0.16
+0.001603956425850431,"frozenset({'other vegetables', 'grapes'})",2,"grapes, other vegetables",0.16
+0.001603956425850431,"frozenset({'ham', 'other vegetables'})",2,"ham, other vegetables",0.16
+0.001603956425850431,"frozenset({'pork', 'pip fruit'})",2,"pip fruit, pork",0.16
+0.001603956425850431,"frozenset({'rolls/buns', 'waffles'})",2,"rolls/buns, waffles",0.16
+0.0015371249081066632,frozenset({'potato products'}),1,potato products,0.154
+0.0015371249081066632,"frozenset({'brown bread', 'beef'})",2,"beef, brown bread",0.154
+0.0015371249081066632,"frozenset({'beverages', 'sausage'})",2,"beverages, sausage",0.154
+0.0015371249081066632,"frozenset({'brown bread', 'bottled beer'})",2,"bottled beer, brown bread",0.154
+0.0015371249081066632,"frozenset({'bottled beer', 'pip fruit'})",2,"bottled beer, pip fruit",0.154
+0.0015371249081066632,"frozenset({'brown bread', 'bottled water'})",2,"bottled water, brown bread",0.154
+0.0015371249081066632,"frozenset({'bottled water', 'coffee'})",2,"bottled water, coffee",0.154
+0.0015371249081066632,"frozenset({'frankfurter', 'brown bread'})",2,"brown bread, frankfurter",0.154
+0.0015371249081066632,"frozenset({'butter', 'pastry'})",2,"butter, pastry",0.154
+0.0015371249081066632,"frozenset({'butter', 'tropical fruit'})",2,"butter, tropical fruit",0.154
+0.0015371249081066632,"frozenset({'canned beer', 'citrus fruit'})",2,"canned beer, citrus fruit",0.154
+0.0015371249081066632,"frozenset({'canned beer', 'fruit/vegetable juice'})",2,"canned beer, fruit/vegetable juice",0.154
+0.0015371249081066632,"frozenset({'canned beer', 'whipped/sour cream'})",2,"canned beer, whipped/sour cream",0.154
+0.0015371249081066632,"frozenset({'canned beer', 'white bread'})",2,"canned beer, white bread",0.154
+0.0015371249081066632,"frozenset({'tropical fruit', 'coffee'})",2,"coffee, tropical fruit",0.154
+0.0015371249081066632,"frozenset({'domestic eggs', 'newspapers'})",2,"domestic eggs, newspapers",0.154
+0.0015371249081066632,"frozenset({'frankfurter', 'shopping bags'})",2,"frankfurter, shopping bags",0.154
+0.0015371249081066632,"frozenset({'soda', 'frozen meals'})",2,"frozen meals, soda",0.154
+0.0015371249081066632,"frozenset({'soda', 'napkins'})",2,"napkins, soda",0.154
+0.0015371249081066632,"frozenset({'whipped/sour cream', 'newspapers'})",2,"newspapers, whipped/sour cream",0.154
+0.0015371249081066632,"frozenset({'onions', 'other vegetables'})",2,"onions, other vegetables",0.154
+0.0015371249081066632,"frozenset({'pork', 'pastry'})",2,"pastry, pork",0.154
+0.0015371249081066632,"frozenset({'whipped/sour cream', 'pastry'})",2,"pastry, whipped/sour cream",0.154
+0.0015371249081066632,"frozenset({'pork', 'sausage'})",2,"pork, sausage",0.154
+0.0015371249081066632,"frozenset({'pork', 'shopping bags'})",2,"pork, shopping bags",0.154
+0.0015371249081066632,"frozenset({'tropical fruit', 'pork'})",2,"pork, tropical fruit",0.154
+0.0015371249081066632,"frozenset({'salty snack', 'yogurt'})",2,"salty snack, yogurt",0.154
+0.0015371249081066632,"frozenset({'white bread', 'soda'})",2,"soda, white bread",0.154
+0.0015371249081066632,"frozenset({'tropical fruit', 'uht-milk'})",2,"tropical fruit, uht-milk",0.154
+0.0014702933903628951,frozenset({'abrasive cleaner'}),1,abrasive cleaner,0.147
+0.0014702933903628951,frozenset({'nut snack'}),1,nut snack,0.147
+0.0014702933903628951,frozenset({'organic sausage'}),1,organic sausage,0.147
+0.0014702933903628951,frozenset({'tidbits'}),1,tidbits,0.147
+0.0014702933903628951,"frozenset({'berries', 'soda'})",2,"berries, soda",0.147
+0.0014702933903628951,"frozenset({'bottled beer', 'shopping bags'})",2,"bottled beer, shopping bags",0.147
+0.0014702933903628951,"frozenset({'canned beer', 'bottled water'})",2,"bottled water, canned beer",0.147
+0.0014702933903628951,"frozenset({'sugar', 'bottled water'})",2,"bottled water, sugar",0.147
+0.0014702933903628951,"frozenset({'tropical fruit', 'brown bread'})",2,"brown bread, tropical fruit",0.147
+0.0014702933903628951,"frozenset({'rolls/buns', 'candy'})",2,"candy, rolls/buns",0.147
+0.0014702933903628951,"frozenset({'citrus fruit', 'pip fruit'})",2,"citrus fruit, pip fruit",0.147
+0.0014702933903628951,"frozenset({'frankfurter', 'coffee'})",2,"coffee, frankfurter",0.147
+0.0014702933903628951,"frozenset({'soda', 'cream cheese'})",2,"cream cheese, soda",0.147
+0.0014702933903628951,"frozenset({'root vegetables', 'curd'})",2,"curd, root vegetables",0.147
+0.0014702933903628951,"frozenset({'dessert', 'sausage'})",2,"dessert, sausage",0.147
+0.0014702933903628951,"frozenset({'soda', 'dessert'})",2,"dessert, soda",0.147
+0.0014702933903628951,"frozenset({'domestic eggs', 'shopping bags'})",2,"domestic eggs, shopping bags",0.147
+0.0014702933903628951,"frozenset({'frankfurter', 'sausage'})",2,"frankfurter, sausage",0.147
+0.0014702933903628951,"frozenset({'frankfurter', 'whipped/sour cream'})",2,"frankfurter, whipped/sour cream",0.147
+0.0014702933903628951,"frozenset({'rolls/buns', 'frozen meals'})",2,"frozen meals, rolls/buns",0.147
+0.0014702933903628951,"frozenset({'fruit/vegetable juice', 'pastry'})",2,"fruit/vegetable juice, pastry",0.147
+0.0014702933903628951,"frozenset({'tropical fruit', 'margarine'})",2,"margarine, tropical fruit",0.147
+0.0014702933903628951,"frozenset({'soda', 'onions'})",2,"onions, soda",0.147
+0.0014702933903628951,"frozenset({'rolls/buns', 'processed cheese'})",2,"processed cheese, rolls/buns",0.147
+0.0014702933903628951,"frozenset({'whole milk', 'processed cheese'})",2,"processed cheese, whole milk",0.147
+0.0014702933903628951,"frozenset({'whole milk', 'sliced cheese'})",2,"sliced cheese, whole milk",0.147
+0.0014702933903628951,"frozenset({'yogurt', 'whole milk', 'sausage'})",3,"sausage, whole milk, yogurt",0.147
+0.001403461872619127,frozenset({'canned fruit'}),1,canned fruit,0.14
+0.001403461872619127,frozenset({'syrup'}),1,syrup,0.14
+0.001403461872619127,"frozenset({'margarine', 'beef'})",2,"beef, margarine",0.14
+0.001403461872619127,"frozenset({'whipped/sour cream', 'beef'})",2,"beef, whipped/sour cream",0.14
+0.001403461872619127,"frozenset({'berries', 'yogurt'})",2,"berries, yogurt",0.14
+0.001403461872619127,"frozenset({'bottled beer', 'frozen vegetables'})",2,"bottled beer, frozen vegetables",0.14
+0.001403461872619127,"frozenset({'chocolate', 'bottled water'})",2,"bottled water, chocolate",0.14
+0.001403461872619127,"frozenset({'margarine', 'bottled water'})",2,"bottled water, margarine",0.14
+0.001403461872619127,"frozenset({'pork', 'bottled water'})",2,"bottled water, pork",0.14
+0.001403461872619127,"frozenset({'butter', 'frankfurter'})",2,"butter, frankfurter",0.14
+0.001403461872619127,"frozenset({'butter', 'fruit/vegetable juice'})",2,"butter, fruit/vegetable juice",0.14
+0.001403461872619127,"frozenset({'butter', 'margarine'})",2,"butter, margarine",0.14
+0.001403461872619127,"frozenset({'butter', 'newspapers'})",2,"butter, newspapers",0.14
+0.001403461872619127,"frozenset({'butter milk', 'soda'})",2,"butter milk, soda",0.14
+0.001403461872619127,"frozenset({'chewing gum', 'yogurt'})",2,"chewing gum, yogurt",0.14
+0.001403461872619127,"frozenset({'tropical fruit', 'chicken'})",2,"chicken, tropical fruit",0.14
+0.001403461872619127,"frozenset({'chocolate', 'sausage'})",2,"chocolate, sausage",0.14
+0.001403461872619127,"frozenset({'tropical fruit', 'chocolate'})",2,"chocolate, tropical fruit",0.14
+0.001403461872619127,"frozenset({'citrus fruit', 'napkins'})",2,"citrus fruit, napkins",0.14
+0.001403461872619127,"frozenset({'citrus fruit', 'specialty chocolate'})",2,"citrus fruit, specialty chocolate",0.14
+0.001403461872619127,"frozenset({'domestic eggs', 'coffee'})",2,"coffee, domestic eggs",0.14
+0.001403461872619127,"frozenset({'coffee', 'pastry'})",2,"coffee, pastry",0.14
+0.001403461872619127,"frozenset({'shopping bags', 'coffee'})",2,"coffee, shopping bags",0.14
+0.001403461872619127,"frozenset({'tropical fruit', 'cream cheese'})",2,"cream cheese, tropical fruit",0.14
+0.001403461872619127,"frozenset({'curd', 'pastry'})",2,"curd, pastry",0.14
+0.001403461872619127,"frozenset({'detergent', 'whole milk'})",2,"detergent, whole milk",0.14
+0.001403461872619127,"frozenset({'frankfurter', 'domestic eggs'})",2,"domestic eggs, frankfurter",0.14
+0.001403461872619127,"frozenset({'fruit/vegetable juice', 'pip fruit'})",2,"fruit/vegetable juice, pip fruit",0.14
+0.001403461872619127,"frozenset({'soda', 'grapes'})",2,"grapes, soda",0.14
+0.001403461872619127,"frozenset({'hygiene articles', 'other vegetables'})",2,"hygiene articles, other vegetables",0.14
+0.001403461872619127,"frozenset({'misc. beverages', 'whole milk'})",2,"misc. beverages, whole milk",0.14
+0.001403461872619127,"frozenset({'sliced cheese', 'other vegetables'})",2,"other vegetables, sliced cheese",0.14
+0.001403461872619127,"frozenset({'salty snack', 'soda'})",2,"salty snack, soda",0.14
+0.001403461872619127,"frozenset({'white bread', 'sausage'})",2,"sausage, white bread",0.14
+0.001403461872619127,"frozenset({'soda', 'specialty chocolate'})",2,"soda, specialty chocolate",0.14
+0.0013366303548753592,frozenset({'skin care'}),1,skin care,0.134
+0.0013366303548753592,frozenset({'soap'}),1,soap,0.134
+0.0013366303548753592,"frozenset({'beef', 'bottled water'})",2,"beef, bottled water",0.134
+0.0013366303548753592,"frozenset({'chicken', 'bottled water'})",2,"bottled water, chicken",0.134
+0.0013366303548753592,"frozenset({'root vegetables', 'brown bread'})",2,"brown bread, root vegetables",0.134
+0.0013366303548753592,"frozenset({'butter', 'shopping bags'})",2,"butter, shopping bags",0.134
+0.0013366303548753592,"frozenset({'canned beer', 'frankfurter'})",2,"canned beer, frankfurter",0.134
+0.0013366303548753592,"frozenset({'canned beer', 'frozen vegetables'})",2,"canned beer, frozen vegetables",0.134
+0.0013366303548753592,"frozenset({'chocolate', 'pip fruit'})",2,"chocolate, pip fruit",0.134
+0.0013366303548753592,"frozenset({'citrus fruit', 'coffee'})",2,"citrus fruit, coffee",0.134
+0.0013366303548753592,"frozenset({'fruit/vegetable juice', 'citrus fruit'})",2,"citrus fruit, fruit/vegetable juice",0.134
+0.0013366303548753592,"frozenset({'citrus fruit', 'pork'})",2,"citrus fruit, pork",0.134
+0.0013366303548753592,"frozenset({'coffee', 'sausage'})",2,"coffee, sausage",0.134
+0.0013366303548753592,"frozenset({'frankfurter', 'curd'})",2,"curd, frankfurter",0.134
+0.0013366303548753592,"frozenset({'curd', 'pip fruit'})",2,"curd, pip fruit",0.134
+0.0013366303548753592,"frozenset({'domestic eggs', 'pastry'})",2,"domestic eggs, pastry",0.134
+0.0013366303548753592,"frozenset({'whole milk', 'flour'})",2,"flour, whole milk",0.134
+0.0013366303548753592,"frozenset({'frankfurter', 'tropical fruit'})",2,"frankfurter, tropical fruit",0.134
+0.0013366303548753592,"frozenset({'yogurt', 'frozen meals'})",2,"frozen meals, yogurt",0.134
+0.0013366303548753592,"frozenset({'frozen vegetables', 'pip fruit'})",2,"frozen vegetables, pip fruit",0.134
+0.0013366303548753592,"frozenset({'tropical fruit', 'hamburger meat'})",2,"hamburger meat, tropical fruit",0.134
+0.0013366303548753592,"frozenset({'rolls/buns', 'hygiene articles'})",2,"hygiene articles, rolls/buns",0.134
+0.0013366303548753592,"frozenset({'soda', 'long life bakery product'})",2,"long life bakery product, soda",0.134
+0.0013366303548753592,"frozenset({'margarine', 'pastry'})",2,"margarine, pastry",0.134
+0.0013366303548753592,"frozenset({'pork', 'margarine'})",2,"margarine, pork",0.134
+0.0013366303548753592,"frozenset({'rolls/buns', 'meat'})",2,"meat, rolls/buns",0.134
+0.0013366303548753592,"frozenset({'root vegetables', 'meat'})",2,"meat, root vegetables",0.134
+0.0013366303548753592,"frozenset({'misc. beverages', 'rolls/buns'})",2,"misc. beverages, rolls/buns",0.134
+0.0013366303548753592,"frozenset({'rolls/buns', 'oil'})",2,"oil, rolls/buns",0.134
+0.0013366303548753592,"frozenset({'root vegetables', 'onions'})",2,"onions, root vegetables",0.134
+0.0013366303548753592,"frozenset({'shopping bags', 'pastry'})",2,"pastry, shopping bags",0.134
+0.0013366303548753592,"frozenset({'rolls/buns', 'red/blush wine'})",2,"red/blush wine, rolls/buns",0.134
+0.0013366303548753592,"frozenset({'root vegetables', 'waffles'})",2,"root vegetables, waffles",0.134
+0.0013366303548753592,"frozenset({'tropical fruit', 'specialty chocolate'})",2,"specialty chocolate, tropical fruit",0.134
+0.0013366303548753592,"frozenset({'whole milk', 'specialty chocolate'})",2,"specialty chocolate, whole milk",0.134
+0.0013366303548753592,"frozenset({'yogurt', 'rolls/buns', 'whole milk'})",3,"rolls/buns, whole milk, yogurt",0.134
+0.0012697988371315912,frozenset({'prosecco'}),1,prosecco,0.127
+0.0012697988371315912,"frozenset({'curd', 'beef'})",2,"beef, curd",0.127
+0.0012697988371315912,"frozenset({'beef', 'frozen vegetables'})",2,"beef, frozen vegetables",0.127
+0.0012697988371315912,"frozenset({'beef', 'shopping bags'})",2,"beef, shopping bags",0.127
+0.0012697988371315912,"frozenset({'berries', 'tropical fruit'})",2,"berries, tropical fruit",0.127
+0.0012697988371315912,"frozenset({'white bread', 'bottled water'})",2,"bottled water, white bread",0.127
+0.0012697988371315912,"frozenset({'brown bread', 'shopping bags'})",2,"brown bread, shopping bags",0.127
+0.0012697988371315912,"frozenset({'butter milk', 'other vegetables'})",2,"butter milk, other vegetables",0.127
+0.0012697988371315912,"frozenset({'butter milk', 'rolls/buns'})",2,"butter milk, rolls/buns",0.127
+0.0012697988371315912,"frozenset({'butter milk', 'yogurt'})",2,"butter milk, yogurt",0.127
+0.0012697988371315912,"frozenset({'candy', 'soda'})",2,"candy, soda",0.127
+0.0012697988371315912,"frozenset({'chicken', 'pastry'})",2,"chicken, pastry",0.127
+0.0012697988371315912,"frozenset({'shopping bags', 'chicken'})",2,"chicken, shopping bags",0.127
+0.0012697988371315912,"frozenset({'whipped/sour cream', 'chicken'})",2,"chicken, whipped/sour cream",0.127
+0.0012697988371315912,"frozenset({'citrus fruit', 'domestic eggs'})",2,"citrus fruit, domestic eggs",0.127
+0.0012697988371315912,"frozenset({'curd', 'shopping bags'})",2,"curd, shopping bags",0.127
+0.0012697988371315912,"frozenset({'frozen meals', 'sausage'})",2,"frozen meals, sausage",0.127
+0.0012697988371315912,"frozenset({'ham', 'rolls/buns'})",2,"ham, rolls/buns",0.127
+0.0012697988371315912,"frozenset({'ham', 'yogurt'})",2,"ham, yogurt",0.127
+0.0012697988371315912,"frozenset({'root vegetables', 'hamburger meat'})",2,"hamburger meat, root vegetables",0.127
+0.0012697988371315912,"frozenset({'yogurt', 'hard cheese'})",2,"hard cheese, yogurt",0.127
+0.0012697988371315912,"frozenset({'ice cream', 'other vegetables'})",2,"ice cream, other vegetables",0.127
+0.0012697988371315912,"frozenset({'margarine', 'pip fruit'})",2,"margarine, pip fruit",0.127
+0.0012697988371315912,"frozenset({'misc. beverages', 'yogurt'})",2,"misc. beverages, yogurt",0.127
+0.0012697988371315912,"frozenset({'tropical fruit', 'napkins'})",2,"napkins, tropical fruit",0.127
+0.0012697988371315912,"frozenset({'newspapers', 'pip fruit'})",2,"newspapers, pip fruit",0.127
+0.0012697988371315912,"frozenset({'yogurt', 'onions'})",2,"onions, yogurt",0.127
+0.0012697988371315912,"frozenset({'sugar', 'other vegetables'})",2,"other vegetables, sugar",0.127
+0.0012697988371315912,"frozenset({'rolls/buns', 'specialty chocolate'})",2,"rolls/buns, specialty chocolate",0.127
+0.0012697988371315912,"frozenset({'root vegetables', 'white bread'})",2,"root vegetables, white bread",0.127
+0.0012697988371315912,"frozenset({'specialty bar', 'soda'})",2,"soda, specialty bar",0.127
+0.0012697988371315912,"frozenset({'soda', 'uht-milk'})",2,"soda, uht-milk",0.127
+0.0012697988371315912,"frozenset({'yogurt', 'soft cheese'})",2,"soft cheese, yogurt",0.127
+0.0012697988371315912,"frozenset({'white wine', 'whole milk'})",2,"white wine, whole milk",0.127
+0.0012029673193878234,"frozenset({'beef', 'pastry'})",2,"beef, pastry",0.12
+0.0012029673193878234,"frozenset({'beverages', 'rolls/buns'})",2,"beverages, rolls/buns",0.12
+0.0012029673193878234,"frozenset({'whipped/sour cream', 'bottled beer'})",2,"bottled beer, whipped/sour cream",0.12
+0.0012029673193878234,"frozenset({'fruit/vegetable juice', 'bottled water'})",2,"bottled water, fruit/vegetable juice",0.12
+0.0012029673193878234,"frozenset({'brown bread', 'curd'})",2,"brown bread, curd",0.12
+0.0012029673193878234,"frozenset({'brown bread', 'domestic eggs'})",2,"brown bread, domestic eggs",0.12
+0.0012029673193878234,"frozenset({'yogurt', 'candy'})",2,"candy, yogurt",0.12
+0.0012029673193878234,"frozenset({'canned beer', 'curd'})",2,"canned beer, curd",0.12
+0.0012029673193878234,"frozenset({'canned beer', 'domestic eggs'})",2,"canned beer, domestic eggs",0.12
+0.0012029673193878234,"frozenset({'canned beer', 'margarine'})",2,"canned beer, margarine",0.12
+0.0012029673193878234,"frozenset({'citrus fruit', 'chicken'})",2,"chicken, citrus fruit",0.12
+0.0012029673193878234,"frozenset({'root vegetables', 'chocolate'})",2,"chocolate, root vegetables",0.12
+0.0012029673193878234,"frozenset({'citrus fruit', 'newspapers'})",2,"citrus fruit, newspapers",0.12
+0.0012029673193878234,"frozenset({'citrus fruit', 'sausage'})",2,"citrus fruit, sausage",0.12
+0.0012029673193878234,"frozenset({'cream cheese', 'sausage'})",2,"cream cheese, sausage",0.12
+0.0012029673193878234,"frozenset({'cream cheese', 'shopping bags'})",2,"cream cheese, shopping bags",0.12
+0.0012029673193878234,"frozenset({'shopping bags', 'dessert'})",2,"dessert, shopping bags",0.12
+0.0012029673193878234,"frozenset({'yogurt', 'dessert'})",2,"dessert, yogurt",0.12
+0.0012029673193878234,"frozenset({'pork', 'domestic eggs'})",2,"domestic eggs, pork",0.12
+0.0012029673193878234,"frozenset({'rolls/buns', 'grapes'})",2,"grapes, rolls/buns",0.12
+0.0012029673193878234,"frozenset({'ham', 'soda'})",2,"ham, soda",0.12
+0.0012029673193878234,"frozenset({'ice cream', 'soda'})",2,"ice cream, soda",0.12
+0.0012029673193878234,"frozenset({'yogurt', 'long life bakery product'})",2,"long life bakery product, yogurt",0.12
+0.0012029673193878234,"frozenset({'misc. beverages', 'other vegetables'})",2,"misc. beverages, other vegetables",0.12
+0.0012029673193878234,"frozenset({'tropical fruit', 'onions'})",2,"onions, tropical fruit",0.12
+0.0012029673193878234,"frozenset({'other vegetables', 'soft cheese'})",2,"other vegetables, soft cheese",0.12
+0.0012029673193878234,"frozenset({'packaged fruit/vegetables', 'rolls/buns'})",2,"packaged fruit/vegetables, rolls/buns",0.12
+0.0012029673193878234,"frozenset({'specialty bar', 'rolls/buns'})",2,"rolls/buns, specialty bar",0.12
+0.0012029673193878234,"frozenset({'root vegetables', 'sliced cheese'})",2,"root vegetables, sliced cheese",0.12
+0.0012029673193878234,"frozenset({'whipped/sour cream', 'shopping bags'})",2,"shopping bags, whipped/sour cream",0.12
+0.0012029673193878234,"frozenset({'sugar', 'soda'})",2,"soda, sugar",0.12
+0.0012029673193878234,"frozenset({'whole milk', 'soft cheese'})",2,"soft cheese, whole milk",0.12
+0.0012029673193878234,"frozenset({'specialty bar', 'yogurt'})",2,"specialty bar, yogurt",0.12
+0.0012029673193878234,"frozenset({'rolls/buns', 'whole milk', 'other vegetables'})",3,"other vegetables, rolls/buns, whole milk",0.12
+0.0011361358016440553,frozenset({'bathroom cleaner'}),1,bathroom cleaner,0.114
+0.0011361358016440553,frozenset({'cookware'}),1,cookware,0.114
+0.0011361358016440553,frozenset({'pudding powder'}),1,pudding powder,0.114
+0.0011361358016440553,"frozenset({'butter', 'beef'})",2,"beef, butter",0.114
+0.0011361358016440553,"frozenset({'domestic eggs', 'beef'})",2,"beef, domestic eggs",0.114
+0.0011361358016440553,"frozenset({'tropical fruit', 'beef'})",2,"beef, tropical fruit",0.114
+0.0011361358016440553,"frozenset({'berries', 'pip fruit'})",2,"berries, pip fruit",0.114
+0.0011361358016440553,"frozenset({'curd', 'bottled beer'})",2,"bottled beer, curd",0.114
+0.0011361358016440553,"frozenset({'butter', 'pip fruit'})",2,"butter, pip fruit",0.114
+0.0011361358016440553,"frozenset({'butter', 'whipped/sour cream'})",2,"butter, whipped/sour cream",0.114
+0.0011361358016440553,"frozenset({'candy', 'other vegetables'})",2,"candy, other vegetables",0.114
+0.0011361358016440553,"frozenset({'canned beer', 'chicken'})",2,"canned beer, chicken",0.114
+0.0011361358016440553,"frozenset({'curd', 'chicken'})",2,"chicken, curd",0.114
+0.0011361358016440553,"frozenset({'citrus fruit', 'curd'})",2,"citrus fruit, curd",0.114
+0.0011361358016440553,"frozenset({'citrus fruit', 'margarine'})",2,"citrus fruit, margarine",0.114
+0.0011361358016440553,"frozenset({'white bread', 'citrus fruit'})",2,"citrus fruit, white bread",0.114
+0.0011361358016440553,"frozenset({'pork', 'curd'})",2,"curd, pork",0.114
+0.0011361358016440553,"frozenset({'fruit/vegetable juice', 'frankfurter'})",2,"frankfurter, fruit/vegetable juice",0.114
+0.0011361358016440553,"frozenset({'ham', 'tropical fruit'})",2,"ham, tropical fruit",0.114
+0.0011361358016440553,"frozenset({'whole milk', 'herbs'})",2,"herbs, whole milk",0.114
+0.0011361358016440553,"frozenset({'yogurt', 'herbs'})",2,"herbs, yogurt",0.114
+0.0011361358016440553,"frozenset({'other vegetables', 'long life bakery product'})",2,"long life bakery product, other vegetables",0.114
+0.0011361358016440553,"frozenset({'whipped/sour cream', 'margarine'})",2,"margarine, whipped/sour cream",0.114
+0.0011361358016440553,"frozenset({'other vegetables', 'red/blush wine'})",2,"other vegetables, red/blush wine",0.114
+0.0011361358016440553,"frozenset({'salty snack', 'sausage'})",2,"salty snack, sausage",0.114
+0.0011361358016440553,"frozenset({'sliced cheese', 'sausage'})",2,"sausage, sliced cheese",0.114
+0.0011361358016440553,"frozenset({'uht-milk', 'sausage'})",2,"sausage, uht-milk",0.114
+0.0011361358016440553,"frozenset({'soda', 'sliced cheese'})",2,"sliced cheese, soda",0.114
+0.0011361358016440553,"frozenset({'tropical fruit', 'waffles'})",2,"tropical fruit, waffles",0.114
+0.0011361358016440553,"frozenset({'yogurt', 'uht-milk'})",2,"uht-milk, yogurt",0.114
+0.0011361358016440553,"frozenset({'waffles', 'yogurt'})",2,"waffles, yogurt",0.114
+0.0011361358016440553,"frozenset({'rolls/buns', 'soda', 'other vegetables'})",3,"other vegetables, rolls/buns, soda",0.114
+0.0011361358016440553,"frozenset({'whole milk', 'soda', 'other vegetables'})",3,"other vegetables, soda, whole milk",0.114
+0.0011361358016440553,"frozenset({'yogurt', 'whole milk', 'other vegetables'})",3,"other vegetables, whole milk, yogurt",0.114
+0.0011361358016440553,"frozenset({'rolls/buns', 'whole milk', 'sausage'})",3,"rolls/buns, sausage, whole milk",0.114
+0.0010693042839002875,frozenset({'cocoa drinks'}),1,cocoa drinks,0.107
+0.0010693042839002875,frozenset({'flower soil/fertilizer'}),1,flower soil/fertilizer,0.107
+0.0010693042839002875,"frozenset({'bottled beer', 'beef'})",2,"beef, bottled beer",0.107
+0.0010693042839002875,"frozenset({'fruit/vegetable juice', 'beef'})",2,"beef, fruit/vegetable juice",0.107
+0.0010693042839002875,"frozenset({'berries', 'bottled water'})",2,"berries, bottled water",0.107
+0.0010693042839002875,"frozenset({'berries', 'pastry'})",2,"berries, pastry",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'berries'})",2,"berries, root vegetables",0.107
+0.0010693042839002875,"frozenset({'beverages', 'bottled water'})",2,"beverages, bottled water",0.107
+0.0010693042839002875,"frozenset({'hamburger meat', 'bottled beer'})",2,"bottled beer, hamburger meat",0.107
+0.0010693042839002875,"frozenset({'margarine', 'bottled beer'})",2,"bottled beer, margarine",0.107
+0.0010693042839002875,"frozenset({'pork', 'bottled beer'})",2,"bottled beer, pork",0.107
+0.0010693042839002875,"frozenset({'bottled water', 'dessert'})",2,"bottled water, dessert",0.107
+0.0010693042839002875,"frozenset({'frozen vegetables', 'bottled water'})",2,"bottled water, frozen vegetables",0.107
+0.0010693042839002875,"frozenset({'bottled water', 'uht-milk'})",2,"bottled water, uht-milk",0.107
+0.0010693042839002875,"frozenset({'brown bread', 'whipped/sour cream'})",2,"brown bread, whipped/sour cream",0.107
+0.0010693042839002875,"frozenset({'canned beer', 'chocolate'})",2,"canned beer, chocolate",0.107
+0.0010693042839002875,"frozenset({'rolls/buns', 'cat food'})",2,"cat food, rolls/buns",0.107
+0.0010693042839002875,"frozenset({'chewing gum', 'other vegetables'})",2,"chewing gum, other vegetables",0.107
+0.0010693042839002875,"frozenset({'chicken', 'pip fruit'})",2,"chicken, pip fruit",0.107
+0.0010693042839002875,"frozenset({'chicken', 'sausage'})",2,"chicken, sausage",0.107
+0.0010693042839002875,"frozenset({'citrus fruit', 'chocolate'})",2,"chocolate, citrus fruit",0.107
+0.0010693042839002875,"frozenset({'pip fruit', 'coffee'})",2,"coffee, pip fruit",0.107
+0.0010693042839002875,"frozenset({'margarine', 'curd'})",2,"curd, margarine",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'dessert'})",2,"dessert, root vegetables",0.107
+0.0010693042839002875,"frozenset({'tropical fruit', 'dessert'})",2,"dessert, tropical fruit",0.107
+0.0010693042839002875,"frozenset({'detergent', 'yogurt'})",2,"detergent, yogurt",0.107
+0.0010693042839002875,"frozenset({'fruit/vegetable juice', 'domestic eggs'})",2,"domestic eggs, fruit/vegetable juice",0.107
+0.0010693042839002875,"frozenset({'tropical fruit', 'flour'})",2,"flour, tropical fruit",0.107
+0.0010693042839002875,"frozenset({'frankfurter', 'frozen vegetables'})",2,"frankfurter, frozen vegetables",0.107
+0.0010693042839002875,"frozenset({'frankfurter', 'newspapers'})",2,"frankfurter, newspapers",0.107
+0.0010693042839002875,"frozenset({'whole milk', 'frozen fish'})",2,"frozen fish, whole milk",0.107
+0.0010693042839002875,"frozenset({'tropical fruit', 'frozen vegetables'})",2,"frozen vegetables, tropical fruit",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'grapes'})",2,"grapes, root vegetables",0.107
+0.0010693042839002875,"frozenset({'grapes', 'sausage'})",2,"grapes, sausage",0.107
+0.0010693042839002875,"frozenset({'hard cheese', 'pip fruit'})",2,"hard cheese, pip fruit",0.107
+0.0010693042839002875,"frozenset({'soda', 'hygiene articles'})",2,"hygiene articles, soda",0.107
+0.0010693042839002875,"frozenset({'long life bakery product', 'sausage'})",2,"long life bakery product, sausage",0.107
+0.0010693042839002875,"frozenset({'tropical fruit', 'long life bakery product'})",2,"long life bakery product, tropical fruit",0.107
+0.0010693042839002875,"frozenset({'misc. beverages', 'sausage'})",2,"misc. beverages, sausage",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'napkins'})",2,"napkins, root vegetables",0.107
+0.0010693042839002875,"frozenset({'yogurt', 'oil'})",2,"oil, yogurt",0.107
+0.0010693042839002875,"frozenset({'whipped/sour cream', 'onions'})",2,"onions, whipped/sour cream",0.107
+0.0010693042839002875,"frozenset({'pasta', 'whole milk'})",2,"pasta, whole milk",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'processed cheese'})",2,"processed cheese, root vegetables",0.107
+0.0010693042839002875,"frozenset({'root vegetables', 'salty snack'})",2,"root vegetables, salty snack",0.107
+0.0010693042839002875,"frozenset({'white bread', 'yogurt'})",2,"white bread, yogurt",0.107
+0.0010693042839002875,"frozenset({'whole milk', 'soda', 'sausage'})",3,"sausage, soda, whole milk",0.107
+0.0010024727661565194,frozenset({'cooking chocolate'}),1,cooking chocolate,0.1
+0.0010024727661565194,frozenset({'ready soups'}),1,ready soups,0.1
+0.0010024727661565194,"frozenset({'canned beer', 'beef'})",2,"beef, canned beer",0.1
+0.0010024727661565194,"frozenset({'frankfurter', 'beef'})",2,"beef, frankfurter",0.1
+0.0010024727661565194,"frozenset({'bottled beer', 'chicken'})",2,"bottled beer, chicken",0.1
+0.0010024727661565194,"frozenset({'bottled beer', 'chocolate'})",2,"bottled beer, chocolate",0.1
+0.0010024727661565194,"frozenset({'onions', 'bottled water'})",2,"bottled water, onions",0.1
+0.0010024727661565194,"frozenset({'butter', 'brown bread'})",2,"brown bread, butter",0.1
+0.0010024727661565194,"frozenset({'white bread', 'brown bread'})",2,"brown bread, white bread",0.1
+0.0010024727661565194,"frozenset({'canned beer', 'butter'})",2,"butter, canned beer",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'butter milk'})",2,"butter milk, root vegetables",0.1
+0.0010024727661565194,"frozenset({'butter milk', 'shopping bags'})",2,"butter milk, shopping bags",0.1
+0.0010024727661565194,"frozenset({'butter milk', 'tropical fruit'})",2,"butter milk, tropical fruit",0.1
+0.0010024727661565194,"frozenset({'citrus fruit', 'candy'})",2,"candy, citrus fruit",0.1
+0.0010024727661565194,"frozenset({'canned beer', 'coffee'})",2,"canned beer, coffee",0.1
+0.0010024727661565194,"frozenset({'canned beer', 'salty snack'})",2,"canned beer, salty snack",0.1
+0.0010024727661565194,"frozenset({'tropical fruit', 'cat food'})",2,"cat food, tropical fruit",0.1
+0.0010024727661565194,"frozenset({'chewing gum', 'soda'})",2,"chewing gum, soda",0.1
+0.0010024727661565194,"frozenset({'domestic eggs', 'chicken'})",2,"chicken, domestic eggs",0.1
+0.0010024727661565194,"frozenset({'margarine', 'chicken'})",2,"chicken, margarine",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'chicken'})",2,"chicken, root vegetables",0.1
+0.0010024727661565194,"frozenset({'citrus fruit', 'cream cheese'})",2,"citrus fruit, cream cheese",0.1
+0.0010024727661565194,"frozenset({'frankfurter', 'cream cheese'})",2,"cream cheese, frankfurter",0.1
+0.0010024727661565194,"frozenset({'curd', 'dessert'})",2,"curd, dessert",0.1
+0.0010024727661565194,"frozenset({'rolls/buns', 'detergent'})",2,"detergent, rolls/buns",0.1
+0.0010024727661565194,"frozenset({'white bread', 'domestic eggs'})",2,"domestic eggs, white bread",0.1
+0.0010024727661565194,"frozenset({'fruit/vegetable juice', 'margarine'})",2,"fruit/vegetable juice, margarine",0.1
+0.0010024727661565194,"frozenset({'hamburger meat', 'pastry'})",2,"hamburger meat, pastry",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'hard cheese'})",2,"hard cheese, root vegetables",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'hygiene articles'})",2,"hygiene articles, root vegetables",0.1
+0.0010024727661565194,"frozenset({'margarine', 'shopping bags'})",2,"margarine, shopping bags",0.1
+0.0010024727661565194,"frozenset({'meat', 'soda'})",2,"meat, soda",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'misc. beverages'})",2,"misc. beverages, root vegetables",0.1
+0.0010024727661565194,"frozenset({'pot plants', 'other vegetables'})",2,"other vegetables, pot plants",0.1
+0.0010024727661565194,"frozenset({'semi-finished bread', 'other vegetables'})",2,"other vegetables, semi-finished bread",0.1
+0.0010024727661565194,"frozenset({'whole milk', 'pickled vegetables'})",2,"pickled vegetables, whole milk",0.1
+0.0010024727661565194,"frozenset({'pot plants', 'whole milk'})",2,"pot plants, whole milk",0.1
+0.0010024727661565194,"frozenset({'rolls/buns', 'seasonal products'})",2,"rolls/buns, seasonal products",0.1
+0.0010024727661565194,"frozenset({'rolls/buns', 'soft cheese'})",2,"rolls/buns, soft cheese",0.1
+0.0010024727661565194,"frozenset({'root vegetables', 'uht-milk'})",2,"root vegetables, uht-milk",0.1
+0.0010024727661565194,"frozenset({'tropical fruit', 'salty snack'})",2,"salty snack, tropical fruit",0.1
+0.0010024727661565194,"frozenset({'tropical fruit', 'sugar'})",2,"sugar, tropical fruit",0.1
+0.0010024727661565194,"frozenset({'tropical fruit', 'white bread'})",2,"tropical fruit, white bread",0.1
+0.0010024727661565194,"frozenset({'white bread', 'whipped/sour cream'})",2,"whipped/sour cream, white bread",0.1
+0.0010024727661565194,"frozenset({'whole milk', 'rolls/buns', 'soda'})",3,"rolls/buns, soda, whole milk",0.1
